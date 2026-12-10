@@ -10,7 +10,7 @@ You can load the widget in three ways. Choose the way that fits your site.
 The project uses jsDelivr to serve the file. Add this tag right before `</body>`.
 
 ```html
-<script src=""></script>
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"></script>
 ```
 
 The `@latest` part points to the newest GitHub release. A new release is created each time a change to `src/`, `build.js`, `package.json`, or `dist/` is pushed to the main branch. Your site then gets the new version without a change from you.

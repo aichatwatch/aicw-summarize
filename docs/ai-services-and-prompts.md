@@ -32,7 +32,7 @@ Each link opens in a new tab. The widget sends the prompt, the page title, and t
 This example shows two services.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-services="claude,chatgpt"
 ></script>
 ```
@@ -40,7 +40,7 @@ This example shows two services.
 This example shows all seven services.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-services="all"
 ></script>
 ```
@@ -52,7 +52,7 @@ The widget builds the text for the AI service in this order: your prompt, the pa
 This example sets one prompt.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-prompt="Explain this article in simple terms:"
 ></script>
 ```
@@ -62,7 +62,7 @@ This example sets one prompt.
 If you put `|` between prompts, the widget picks one prompt at random. The widget picks when it builds the popup. This happens when the page loads. It happens again if the theme changes. Empty parts are ignored.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-prompt="Summarize this page:|Explain this article in simple terms:|Give me the key takeaways from:"
 ></script>
 ```
@@ -72,7 +72,7 @@ If you put `|` between prompts, the widget picks one prompt at random. The widge
 To show only share buttons, set `data-summarize` to `false`. See [Share services](/share-services).
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-summarize="false"
 ></script>
 ```

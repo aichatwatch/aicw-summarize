@@ -21,7 +21,7 @@ On the left and right edges, the button is a vertical bar at the middle of the p
 This example puts the button at the bottom.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-position="bottom"
 ></script>
 ```
@@ -33,7 +33,7 @@ A small screen is 767 pixels wide or less. On a small screen the button is a hor
 This example hides the widget on small screens.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-mobile-position="none"
 ></script>
 ```
@@ -45,7 +45,7 @@ If you do not set `data-label`, the button shows "Summarize". If you turn off th
 This example sets a custom label.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-label="Ask AI"
 ></script>
 ```
@@ -59,7 +59,7 @@ The default time is 30 days. To change it, set `data-remember-close-days`. If th
 This example hides a closed widget for 7 days.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-remember-close-days="7"
 ></script>
 ```
@@ -67,7 +67,7 @@ This example hides a closed widget for 7 days.
 This example hides a closed widget forever.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-remember-close-days="0"
 ></script>
 ```

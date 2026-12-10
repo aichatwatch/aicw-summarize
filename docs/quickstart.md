@@ -10,7 +10,7 @@ This page shows how to add the widget to a web page. You need access to the HTML
     Copy this tag.
 
     ```html
-    <script src=""></script>
+    <script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"></script>
     ```
   </Step>
   <Step title="Paste it before the closing body tag">
