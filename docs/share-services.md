@@ -38,7 +38,7 @@ All services except `copy` open in a new tab. The `copy` button does not leave t
 This example shows four buttons.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-share-services="whatsapp,x,linkedin,copy"
 ></script>
 ```
@@ -46,7 +46,7 @@ This example shows four buttons.
 This example shows AI services only. It turns off the share section.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-share="false"
 ></script>
 ```
@@ -54,7 +54,7 @@ This example shows AI services only. It turns off the share section.
 This example shows share buttons only.
 
 ```html
-<script src=""
+<script src="https://cdn.jsdelivr.net/gh/aichatwatch/aicw-summarize@latest/dist/aicw-summarize.min.js"
   data-summarize="false"
   data-share-services="whatsapp,x,linkedin,copy"
 ></script>
